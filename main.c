@@ -1,36 +1,17 @@
 #include <stdio.h>
+#include <stdlib.h>
+
 int main()
 {
-    int choice;
-    float a,b;
-    printf("Enter two numbers",:);
-    scanf(%f%f'&a,&b);
-    printf("\n---ELECTRICAL CACULATION---\n");
-    print("1.Addition\n");
-    print("2.Subtraction\n");
-    print("3.Multiplication\n");
-    print("4.Division\n");
-    print("Enter your choice:");
-    scanf("%d",& choice:);
-    switch(choice)
-    {
-        case1:
-            printf("Addition=%2f",a+b);
-            break;
-        case2:
-            print("Subtraction=%2f",a-b);
-            break;
-        case3:
-            print("Multiplication=2f",a*b);
-            break;
-        case4:
-            if(b!=0)
-               print("Division=%2f",a/b);
-            else
-               print("Division by zero is not possible",a/b);
-               break;
-    default:
-        print("invalid choice");
-  }
-  return 0;
+    int r1,r2,r3,rs;;
+    printf("Enter the value r1: ");
+    scanf("%d",&r1);
+    printf("Enter the value r2: ");
+    scanf("%d",&r2);
+    printf("Enter the value r3: ");
+    scanf("%d",&r3);
+    rs=r1+r2+r3;
+    printf("Total resistance:%d\n",rs);
+    return 0;
+
 }
